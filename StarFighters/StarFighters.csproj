@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UseWPF>true</UseWPF>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.6" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Star Wars Main Theme (Full).mp3" />
+      <Content Include="Star Wars Main Theme (Full).mp3">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="images\x-wing.png" />
+      <Resource Include="images\x-wing.png" />
+      <None Remove="images\Falcon.png" />
+      <None Remove="images\Gemini_Generated_Image_ysfilsysfilsysfi-removebg-preview.png" />
+      <Resource Include="images\falcon.png" />
+      <None Remove="images\A-Wing.png" />
+      <Resource Include="images\A-Wing.png" />
+      <None Remove="images\Y-Wing.png" />
+      <Resource Include="images\Y-Wing.png" />
+      <None Remove="images\Tie-Fighter.png" />
+      <Resource Include="images\Tie-Fighter.png" />
+      <Resource Include="images\Tatooin.png" />
+      <Resource Include="images\Hot.png" />
+      <Resource Include="images\Nabu.png" />
+      <Resource Include="images\Mustafar.png" />
+    </ItemGroup>
+
+</Project>

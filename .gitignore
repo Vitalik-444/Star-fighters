@@ -1,0 +1,18 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# IDE settings
+.idea/
+**/.idea/
+.vs/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
